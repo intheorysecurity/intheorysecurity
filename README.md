@@ -63,8 +63,12 @@ The goal is to turn security concepts into working solutions, explore emerging t
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=intheorysecurity&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=intheorysecurity&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+    alt="Most Used Languages"
+  />
 </p>
+
 
 ---
 
