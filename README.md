@@ -1,51 +1,74 @@
-<h1 align="center">🕹️ Intheory Security Demo Repo 🕹️</h1>
-<h3 align="center">A GitHub Repo with collection of Demo Applications</h3>
-
---- 
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-    <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40" /> </a>
-    <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40" /> </a>
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40" /> </a>
-    <a href="https://www.w3schools.com/cs/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40" /> </a>
-    <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40" /> </a>
-    <a href="https://dotnet.microsoft.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40" /> </a> 
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" /> </a>
-    <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40" /> </a>
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" /> </a>
-    <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" /> </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" /> </a>
-    <a href="https://kubernetes.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40" /> </a>
-    <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40" /> </a>
-    <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> <img src="https://www.freeiconspng.com/uploads/sql-server-icon-png-8.png" alt="mssql" width="40" height="40" /> </a>
-    <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" /> </a>
-    <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40" /> </a>
-    <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40" /> </a>
-    <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" /> </a> 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B66,100:0891B2&height=220&section=header&text=Intheory%20Security&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Identity%20%7C%20Security%20%7C%20Engineering&descAlignY=62" alt="Intheory Security" />
 </p>
 
-<!--<h3 align="left">Learning
-<p>
-    <a href="https://www.nginx.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40" /> </a>
-    <a href="https://vuepress.vuejs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/AliasIO/wappalyzer/master/src/drivers/webextension/images/icons/VuePress.svg" alt="vuepress" width="40" height="40" /> </a>
-    <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40" /> </a>
-    <a href="https://www.elastic.co" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40" /> </a>
-    <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" /> </a>
-    <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40" /> </a>
-    <a href="https://flask.palletsprojects.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40" /> </a>
-    <a href="https://cloud.google.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40" /> </a>
-    <a href="https://golang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40" /> </a>
-    <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40" /> </a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=0891B2&center=true&vCenter=true&width=650&lines=Where+identity%2C+security%2C+and+technology+converge.;Explore.+Build.+Secure.+Repeat." alt="Where identity, security, and technology converge." />
 </p>
-</h3>-->
+
+<p align="center">
+  <a href="https://intheorysecurity.com"><img src="https://img.shields.io/badge/Website-Intheory%20Security-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://github.com/intheorysecurity"><img src="https://img.shields.io/badge/GitHub-Intheory%20Security-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+## About Intheory Security
+
+Intheory Security is an independent technical lab featuring demonstration applications, proof-of-concept implementations, and hands-on experiments in identity, cybersecurity, application development, and infrastructure.
+
+The goal is to turn security concepts into working solutions, explore emerging technologies, and demonstrate practical integration patterns.
+
+## Focus Areas
+
+| Domain | Focus |
+| :--- | :--- |
+| 🔐 Identity & Access Management | Authentication, authorization, SSO, MFA and identity governance |
+| 🛡️ Application & API Security | OAuth 2.0, OpenID Connect, DPoP and secure APIs |
+| 🔑 Secrets & Privileged Access | Secrets management, credential protection and PAM |
+| ☁️ Cloud & Infrastructure | Containers, virtualization, networking and self-hosted services |
+| 💻 Application Development | Full-stack applications, integrations and automation |
+
+## Technology Stack
+
+### Languages
+
+![Languages](https://skillicons.dev/icons?i=js,ts,python,java,cs,bash,html,css)
+
+### Frameworks & Runtimes
+
+![Frameworks](https://skillicons.dev/icons?i=nextjs,react,nodejs,dotnet,bootstrap)
+
+### Cloud & Infrastructure
+
+![Infrastructure](https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,nginx,heroku)
+
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+
+### Identity & Security
+
+![Okta](https://img.shields.io/badge/Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)
+![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![Vault](https://img.shields.io/badge/HashiCorp_Vault-000000?style=for-the-badge&logo=vault&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+### Databases
+
+![MySQL](https://skillicons.dev/icons?i=mysql)
+
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge)
+
+### Developer Tools
+
+![Developer Tools](https://skillicons.dev/icons?i=git,github,postman,vscode)
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=intheorysecurity&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+</p>
 
 ---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=intheorysecurity&show_icons=true&locale=en&layout=compact" alt="intheorysecurity" /></p>
+<p align="center"><sub>Projects are intended for educational, demonstration, and research purposes.</sub></p>
+<p align="center"><strong>Explore. Build. Secure. Repeat.</strong></p>
 
-<!--<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=intheorysecurity&show_icons=true&locale=en" alt="intheorysecurity" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=intheorysecurity&" alt="intheorysecurity" /></p>-->
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:123B66,100:0891B2&height=100&section=footer" alt="" />
